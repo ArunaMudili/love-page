@@ -488,6 +488,173 @@
             0% { transform: scale(0.5); opacity: 1; }
             100% { transform: scale(2); opacity: 0; }
         }
+
+        /* Responsive Styles */
+        @media (max-width: 768px) {
+            .container {
+                padding: 35px 25px;
+                max-width: 85%;
+            }
+
+            .question-icon {
+                font-size: 70px;
+            }
+
+            h1 {
+                font-size: 32px;
+            }
+
+            .subtitle {
+                font-size: 14px;
+            }
+
+            .btn {
+                padding: 14px 35px;
+                font-size: 16px;
+            }
+
+            .buttons {
+                gap: 15px;
+            }
+
+            .success-screen h1,
+            .wedding-confirmed h1 {
+                font-size: 48px;
+            }
+
+            .big-heart {
+                font-size: 120px;
+            }
+
+            .success-screen p,
+            .wedding-confirmed p {
+                font-size: 20px;
+            }
+
+            .places-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 15px;
+                max-width: 320px;
+            }
+
+            .place-card {
+                padding: 20px 15px;
+            }
+
+            .place-icon {
+                font-size: 40px;
+            }
+
+            .place-card span:last-child {
+                font-size: 13px;
+            }
+
+            .second-question h1,
+            .third-question h1,
+            .wedding-places h1 {
+                font-size: 36px;
+            }
+
+            .second-question .question-icon,
+            .third-question .question-icon {
+                font-size: 65px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 30px 20px;
+                width: 92%;
+            }
+
+            .question-icon {
+                font-size: 60px;
+                margin-bottom: 15px;
+            }
+
+            h1 {
+                font-size: 28px;
+            }
+
+            .subtitle {
+                font-size: 13px;
+                margin-bottom: 25px;
+            }
+
+            .btn {
+                padding: 12px 28px;
+                font-size: 14px;
+            }
+
+            .buttons {
+                gap: 10px;
+            }
+
+            .success-screen h1,
+            .wedding-confirmed h1 {
+                font-size: 38px;
+            }
+
+            .big-heart {
+                font-size: 100px;
+            }
+
+            .success-screen p,
+            .wedding-confirmed p {
+                font-size: 18px;
+            }
+
+            .places-grid {
+                gap: 12px;
+                max-width: 280px;
+            }
+
+            .place-card {
+                padding: 15px 10px;
+            }
+
+            .place-icon {
+                font-size: 35px;
+            }
+
+            .place-card span:last-child {
+                font-size: 12px;
+            }
+
+            .second-question h1,
+            .third-question h1,
+            .wedding-places h1 {
+                font-size: 28px;
+            }
+
+            .second-question .question-icon,
+            .third-question .question-icon {
+                font-size: 55px;
+            }
+
+            .wedding-places {
+                padding: 15px;
+            }
+        }
+
+        /* For tablets in landscape */
+        @media (min-width: 769px) and (max-width: 1024px) {
+            .container {
+                max-width: 500px;
+            }
+
+            h1 {
+                font-size: 38px;
+            }
+
+            .question-icon {
+                font-size: 85px;
+            }
+
+            .places-grid {
+                max-width: 400px;
+            }
+        }
     </style>
 </head>
 <body>
